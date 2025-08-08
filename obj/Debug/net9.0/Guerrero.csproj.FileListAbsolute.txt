@@ -1,0 +1,14 @@
+E:\INGENIERIA\LenguajeObjetos\Guerrero\bin\Debug\net9.0\Guerrero.exe
+E:\INGENIERIA\LenguajeObjetos\Guerrero\bin\Debug\net9.0\Guerrero.deps.json
+E:\INGENIERIA\LenguajeObjetos\Guerrero\bin\Debug\net9.0\Guerrero.runtimeconfig.json
+E:\INGENIERIA\LenguajeObjetos\Guerrero\bin\Debug\net9.0\Guerrero.dll
+E:\INGENIERIA\LenguajeObjetos\Guerrero\bin\Debug\net9.0\Guerrero.pdb
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\Guerrero.GeneratedMSBuildEditorConfig.editorconfig
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\Guerrero.AssemblyInfoInputs.cache
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\Guerrero.AssemblyInfo.cs
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\Guerrero.csproj.CoreCompileInputs.cache
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\Guerrero.dll
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\refint\Guerrero.dll
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\Guerrero.pdb
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\Guerrero.genruntimeconfig.cache
+E:\INGENIERIA\LenguajeObjetos\Guerrero\obj\Debug\net9.0\ref\Guerrero.dll
